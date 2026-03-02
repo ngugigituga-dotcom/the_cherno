@@ -1,0 +1,877 @@
+hey what's up guys My Name Is AO and
+hey what's up guys My Name Is AO and
+hey what's up guys My Name Is AO and
+welcome to the first episode of game
+welcome to the first episode of game
+welcome to the first episode of game
+programming so this is an entirely new
+programming so this is an entirely new
+programming so this is an entirely new
+series that I'm that I'm doing uh and
+series that I'm that I'm doing uh and
+series that I'm that I'm doing uh and
+basically the goal of this series is to
+basically the goal of this series is to
+basically the goal of this series is to
+make a game kind of like Realm of the
+make a game kind of like Realm of the
+make a game kind of like Realm of the
+Mad God um from scratch in in Java and
+Mad God um from scratch in in Java and
+Mad God um from scratch in in Java and
+the I I guess the goal really of this
+the I I guess the goal really of this
+the I I guess the goal really of this
+series is to teach you guys every single
+series is to teach you guys every single
+series is to teach you guys every single
+line of code that goes into making a
+line of code that goes into making a
+line of code that goes into making a
+game like R of the Mad God so um we will
+game like R of the Mad God so um we will
+game like R of the Mad God so um we will
+be making it completely from scratch in
+be making it completely from scratch in
+be making it completely from scratch in
+pure Java we're not going to use any
+pure Java we're not going to use any
+pure Java we're not going to use any
+libraries we're going to build build the
+libraries we're going to build build the
+libraries we're going to build build the
+entire game engine from scratch by
+entire game engine from scratch by
+entire game engine from scratch by
+ourselves and every video it's going to
+ourselves and every video it's going to
+ourselves and every video it's going to
+be quite short right I want to try and
+be quite short right I want to try and
+be quite short right I want to try and
+keep every video under 5 minutes um
+keep every video under 5 minutes um
+keep every video under 5 minutes um
+maybe preferably around 3 minutes and um
+maybe preferably around 3 minutes and um
+maybe preferably around 3 minutes and um
+and we'll only add a few lines of code
+and we'll only add a few lines of code
+and we'll only add a few lines of code
+per video but we will completely discuss
+per video but we will completely discuss
+per video but we will completely discuss
+them and I'm going to make sure that you
+them and I'm going to make sure that you
+them and I'm going to make sure that you
+guys understand every single line of
+guys understand every single line of
+guys understand every single line of
+code that you guys are writing so that
+code that you guys are writing so that
+code that you guys are writing so that
+you actually learn something and you
+you actually learn something and you
+you actually learn something and you
+know can go on and make your own games
+know can go on and make your own games
+know can go on and make your own games
+based on uh based on this series so um
+based on uh based on this series so um
+based on uh based on this series so um
+yeah I'm going to try and put out a
+yeah I'm going to try and put out a
+yeah I'm going to try and put out a
+video every day right every day maybe
+video every day right every day maybe
+video every day right every day maybe
+like a 3 minute video um where we just
+like a 3 minute video um where we just
+like a 3 minute video um where we just
+add a few lines of code so uh yeah let's
+add a few lines of code so uh yeah let's
+add a few lines of code so uh yeah let's
+let's just jump into it so um I'm using
+let's just jump into it so um I'm using
+let's just jump into it so um I'm using
+an IDE an integrated development
+an IDE an integrated development
+an IDE an integrated development
+environment uh called um Eclipse now you
+environment uh called um Eclipse now you
+environment uh called um Eclipse now you
+can download Eclipse it's free the link
+can download Eclipse it's free the link
+can download Eclipse it's free the link
+is in the description to download it um
+is in the description to download it um
+is in the description to download it um
+in my opinion it's the best idea for
+in my opinion it's the best idea for
+in my opinion it's the best idea for
+Java that you can ever use we're using
+Java that you can ever use we're using
+Java that you can ever use we're using
+Java by the way so um yeah just in case
+Java by the way so um yeah just in case
+Java by the way so um yeah just in case
+I didn't mention that so once you do
+I didn't mention that so once you do
+I didn't mention that so once you do
+actually get Eclipse once you download
+actually get Eclipse once you download
+actually get Eclipse once you download
+it and unzip it you can't really install
+it and unzip it you can't really install
+it and unzip it you can't really install
+it but you just unzip it to you know
+it but you just unzip it to you know
+it but you just unzip it to you know
+preferred location um you'll get this
+preferred location um you'll get this
+preferred location um you'll get this
+View and all you have to do is hit
+View and all you have to do is hit
+View and all you have to do is hit
+workbench right here in the top right
+workbench right here in the top right
+workbench right here in the top right
+now this is actually
+now this is actually
+now this is actually
+um this is
+um this is
+um this is
+actually uh Indigo right there's a new
+actually uh Indigo right there's a new
+actually uh Indigo right there's a new
+version I don't like it so I'm I'm going
+version I don't like it so I'm I'm going
+version I don't like it so I'm I'm going
+to be using Indigo for this so if you
+to be using Indigo for this so if you
+to be using Indigo for this so if you
+want to follow along exactly with this I
+want to follow along exactly with this I
+want to follow along exactly with this I
+suggest you download the Indigo version
+suggest you download the Indigo version
+suggest you download the Indigo version
+um helius is also great I don't like the
+um helius is also great I don't like the
+um helius is also great I don't like the
+new one though it's I don't know just
+new one though it's I don't know just
+new one though it's I don't know just
+don't like it so I hit workbench and um
+don't like it so I hit workbench and um
+don't like it so I hit workbench and um
+you you'll get gred with this now in
+you you'll get gred with this now in
+you you'll get gred with this now in
+this case you'll see that we're actually
+this case you'll see that we're actually
+this case you'll see that we're actually
+in Java e we don't want to use that we
+in Java e we don't want to use that we
+in Java e we don't want to use that we
+want to use Java right so hit this
+want to use Java right so hit this
+want to use Java right so hit this
+little button called open perspective if
+little button called open perspective if
+little button called open perspective if
+you see Java e here and then hit Java
+you see Java e here and then hit Java
+you see Java e here and then hit Java
+and that's it and it'll switch over to
+and that's it and it'll switch over to
+and that's it and it'll switch over to
+Java now I'm just going to organize this
+Java now I'm just going to organize this
+Java now I'm just going to organize this
+slightly
+slightly
+slightly
+right so um I'm going to assume that you
+right so um I'm going to assume that you
+right so um I'm going to assume that you
+guys have minimal knowledge if you know
+guys have minimal knowledge if you know
+guys have minimal knowledge if you know
+at all um knowledge of Jaa so we're
+at all um knowledge of Jaa so we're
+at all um knowledge of Jaa so we're
+going to sort of take things from the
+going to sort of take things from the
+going to sort of take things from the
+top so Java operates on a class based
+top so Java operates on a class based
+top so Java operates on a class based
+system like a file based system so in
+system like a file based system so in
+system like a file based system so in
+other words you have groups of code in
+other words you have groups of code in
+other words you have groups of code in
+separate files or or or as they're
+separate files or or or as they're
+separate files or or or as they're
+called in Java classes so we need to
+called in Java classes so we need to
+called in Java classes so we need to
+create a class to start off programming
+create a class to start off programming
+create a class to start off programming
+right we can't just program here this is
+right we can't just program here this is
+right we can't just program here this is
+can't do this you have to make a file to
+can't do this you have to make a file to
+can't do this you have to make a file to
+actually contain all all your code in it
+actually contain all all your code in it
+actually contain all all your code in it
+so I hit file hit new and hit Java
+so I hit file hit new and hit Java
+so I hit file hit new and hit Java
+project that's the first thing we need
+project that's the first thing we need
+project that's the first thing we need
+to do we need to make a new jav Java
+to do we need to make a new jav Java
+to do we need to make a new jav Java
+project now I'm just going to call this
+project now I'm just going to call this
+project now I'm just going to call this
+um I don't actually have a name for this
+um I don't actually have a name for this
+um I don't actually have a name for this
+game so I'm just going to go ahead and
+game so I'm just going to go ahead and
+game so I'm just going to go ahead and
+call it rain okay we might add some rain
+call it rain okay we might add some rain
+call it rain okay we might add some rain
+or something to justify that but I'm
+or something to justify that but I'm
+or something to justify that but I'm
+just going to call it rain again this is
+just going to call it rain again this is
+just going to call it rain again this is
+just the name of your Java project you
+just the name of your Java project you
+just the name of your Java project you
+can name this anything you want hit
+can name this anything you want hit
+can name this anything you want hit
+finish now we've got a project I'm
+finish now we've got a project I'm
+finish now we've got a project I'm
+actually going to open up a new uh view
+actually going to open up a new uh view
+actually going to open up a new uh view
+so if you go window Show view and then
+so if you go window Show view and then
+so if you go window Show view and then
+um um Navigator you'll actually get more
+um um Navigator you'll actually get more
+um um Navigator you'll actually get more
+of like a folder structure um and I
+of like a folder structure um and I
+of like a folder structure um and I
+actually prefer this to the package
+actually prefer this to the package
+actually prefer this to the package
+Explorer so we have a few um different
+Explorer so we have a few um different
+Explorer so we have a few um different
+folders we don't need to worry about any
+folders we don't need to worry about any
+folders we don't need to worry about any
+of this except for the source folder the
+of this except for the source folder the
+of this except for the source folder the
+source folder is where our source code
+source folder is where our source code
+source folder is where our source code
+is so right click on that hit new and
+is so right click on that hit new and
+is so right click on that hit new and
+hit
+hit
+hit
+class now we're going to create a class
+class now we're going to create a class
+class now we're going to create a class
+for our um for our game so what I want
+for our um for our game so what I want
+for our um for our game so what I want
+to do right now is actually put it
+to do right now is actually put it
+to do right now is actually put it
+inside a package now a package is like a
+inside a package now a package is like a
+inside a package now a package is like a
+folder structure it's like a hierarchy
+folder structure it's like a hierarchy
+folder structure it's like a hierarchy
+so it's it's quite a convention in Java
+so it's it's quite a convention in Java
+so it's it's quite a convention in Java
+to actually use like your internet
+to actually use like your internet
+to actually use like your internet
+domain name as a um as like a folder
+domain name as a um as like a folder
+domain name as a um as like a folder
+structure so so in other words I own the
+structure so so in other words I own the
+structure so so in other words I own the
+domain the cher.com so what I'm going to
+domain the cher.com so what I'm going to
+domain the cher.com so what I'm going to
+do is hit com do the Cho right and
+do is hit com do the Cho right and
+do is hit com do the Cho right and
+basically what dots are are new folders
+basically what dots are are new folders
+basically what dots are are new folders
+it's the same thing in Windows Explorer
+it's the same thing in Windows Explorer
+it's the same thing in Windows Explorer
+if you did back slash or for slash it's
+if you did back slash or for slash it's
+if you did back slash or for slash it's
+a new folder in Java they're
+a new folder in Java they're
+a new folder in Java they're
+dots or in this case in packages Java
+dots or in this case in packages Java
+dots or in this case in packages Java
+packages the dots hit another Dot and
+packages the dots hit another Dot and
+packages the dots hit another Dot and
+we're just going to call this rain right
+we're just going to call this rain right
+we're just going to call this rain right
+right so com is com. the chnal is like
+right so com is com. the chnal is like
+right so com is com. the chnal is like
+our domain name and then rain is um the
+our domain name and then rain is um the
+our domain name and then rain is um the
+name of our project right and that's it
+name of our project right and that's it
+name of our project right and that's it
+we'll just leave it right there in the
+we'll just leave it right there in the
+we'll just leave it right there in the
+root folder of of our project and we're
+root folder of of our project and we're
+root folder of of our project and we're
+going to name the class um I'm just
+going to name the class um I'm just
+going to name the class um I'm just
+going to name it game right this is
+going to name it game right this is
+going to name it game right this is
+going to be our main class which will
+going to be our main class which will
+going to be our main class which will
+actually run the game right um there's a
+actually run the game right um there's a
+actually run the game right um there's a
+few things that I don't like about this
+few things that I don't like about this
+few things that I don't like about this
+that that I'm going to change right now
+that that I'm going to change right now
+that that I'm going to change right now
+first of all I'm going to hit window
+first of all I'm going to hit window
+first of all I'm going to hit window
+preferences and under General
+preferences and under General
+preferences and under General
+um I want to go ahead and go to editors
+um I want to go ahead and go to editors
+um I want to go ahead and go to editors
+and then text editors and hit show line
+and then text editors and hit show line
+and then text editors and hit show line
+numbers okay this is just a this is just
+numbers okay this is just a this is just
+numbers okay this is just a this is just
+a personal preference I do like seeing
+a personal preference I do like seeing
+a personal preference I do like seeing
+line numbers um it's great for debugging
+line numbers um it's great for debugging
+line numbers um it's great for debugging
+if you get an error saying that there's
+if you get an error saying that there's
+if you get an error saying that there's
+an error at line 196 for example you
+an error at line 196 for example you
+an error at line 196 for example you
+will immediately know where that is and
+will immediately know where that is and
+will immediately know where that is and
+you won't actually have to you know try
+you won't actually have to you know try
+you won't actually have to you know try
+and find it or click on the uh click on
+and find it or click on the uh click on
+and find it or click on the uh click on
+the link to it um and uh that's probably
+the link to it um and uh that's probably
+the link to it um and uh that's probably
+it I'm also going to actually increase
+it I'm also going to actually increase
+it I'm also going to actually increase
+the font so under appearance
+the font so under appearance
+the font so under appearance
+um colors and fonts I'm just going to go
+um colors and fonts I'm just going to go
+um colors and fonts I'm just going to go
+ahead
+ahead
+ahead
+and under Java there's a Java edited
+and under Java there's a Java edited
+and under Java there's a Java edited
+text font let's double click on that I'm
+text font let's double click on that I'm
+text font let's double click on that I'm
+going to just set it to CER new and
+going to just set it to CER new and
+going to just set it to CER new and
+probably about like maybe 14 size just
+probably about like maybe 14 size just
+probably about like maybe 14 size just
+so you guys can see a bit better all
+so you guys can see a bit better all
+so you guys can see a bit better all
+right I don't actually like programming
+right I don't actually like programming
+right I don't actually like programming
+in such a large font but um this will
+in such a large font but um this will
+in such a large font but um this will
+help you guys out so yeah so now we have
+help you guys out so yeah so now we have
+help you guys out so yeah so now we have
+line numbers and this is all set up um
+line numbers and this is all set up um
+line numbers and this is all set up um
+the next thing to do is we're just going
+the next thing to do is we're just going
+the next thing to do is we're just going
+to actually start coding the game itself
+to actually start coding the game itself
+to actually start coding the game itself
+so I am going to add a few lines of code
+so I am going to add a few lines of code
+so I am going to add a few lines of code
+this video even though we're way over
+this video even though we're way over
+this video even though we're way over
+time um but this really is the first
+time um but this really is the first
+time um but this really is the first
+video and I do want to actually write
+video and I do want to actually write
+video and I do want to actually write
+something
+something
+something
+so essentially what we've done is we've
+so essentially what we've done is we've
+so essentially what we've done is we've
+declared a package right we've had we
+declared a package right we've had we
+declared a package right we've had we
+have a package declaration which says
+have a package declaration which says
+have a package declaration which says
+that the package for this class is com.
+that the package for this class is com.
+that the package for this class is com.
+cho. rain right so if you look over here
+cho. rain right so if you look over here
+cho. rain right so if you look over here
+in our Navigator you'll actually see
+in our Navigator you'll actually see
+in our Navigator you'll actually see
+that there's a folder inside source
+that there's a folder inside source
+that there's a folder inside source
+called com right there's a folder inside
+called com right there's a folder inside
+called com right there's a folder inside
+com called the chero then there's a
+com called the chero then there's a
+com called the chero then there's a
+folder inside the Cho called
+folder inside the Cho called
+folder inside the Cho called
+rain and r R and then inside rain
+rain and r R and then inside rain
+rain and r R and then inside rain
+there's this class called game. Java
+there's this class called game. Java
+there's this class called game. Java
+which is what we just created now we
+which is what we just created now we
+which is what we just created now we
+declare the class as a public class
+declare the class as a public class
+declare the class as a public class
+public class game and then inside inside
+public class game and then inside inside
+public class game and then inside inside
+these two curly brackets is where our
+these two curly brackets is where our
+these two curly brackets is where our
+all all of our code for this class um is
+all all of our code for this class um is
+all all of our code for this class um is
+inside of so first thing we'll do
+inside of so first thing we'll do
+inside of so first thing we'll do
+is once once we've sort of thought of a
+is once once we've sort of thought of a
+is once once we've sort of thought of a
+game we actually need to declare a few
+game we actually need to declare a few
+game we actually need to declare a few
+things so first of all the thing that I
+things so first of all the thing that I
+things so first of all the thing that I
+like to start off with is the size you
+like to start off with is the size you
+like to start off with is the size you
+know how big is this game going to be
+know how big is this game going to be
+know how big is this game going to be
+like in terms of the the window for the
+like in terms of the the window for the
+like in terms of the the window for the
+game what's the resolution of the window
+game what's the resolution of the window
+game what's the resolution of the window
+right let's start off with screen
+right let's start off with screen
+right let's start off with screen
+resolution so what I'm going to do is
+resolution so what I'm going to do is
+resolution so what I'm going to do is
+I'm going to type public static
+I'm going to type public static
+I'm going to type public static
+int
+int
+int
+width and I'm going to set that equal to
+width and I'm going to set that equal to
+width and I'm going to set that equal to
+300 and I'll explain all this in a
+300 and I'll explain all this in a
+300 and I'll explain all this in a
+second now first of all public means
+second now first of all public means
+second now first of all public means
+that it can be accessed throughout our
+that it can be accessed throughout our
+that it can be accessed throughout our
+entire project so whatever class we're
+entire project so whatever class we're
+entire project so whatever class we're
+in we can access this width variable
+in we can access this width variable
+in we can access this width variable
+right static means that for this class
+right static means that for this class
+right static means that for this class
+essentially what static means is that
+essentially what static means is that
+essentially what static means is that
+for this game class it's going to remain
+for this game class it's going to remain
+for this game class it's going to remain
+the same so if we have multiple
+the same so if we have multiple
+the same so if we have multiple
+instances of the game class width is
+instances of the game class width is
+instances of the game class width is
+always going to equal 300 it's not going
+always going to equal 300 it's not going
+always going to equal 300 it's not going
+to change now we won't have static in
+to change now we won't have static in
+to change now we won't have static in
+static references um we won't have
+static references um we won't have
+static references um we won't have
+static in sorry we we will not have
+static in sorry we we will not have
+static in sorry we we will not have
+instances of the game class we'll only
+instances of the game class we'll only
+instances of the game class we'll only
+have one instance of the game class we
+have one instance of the game class we
+have one instance of the game class we
+will not have multiple instances so
+will not have multiple instances so
+will not have multiple instances so
+static isn't really necessary but what
+static isn't really necessary but what
+static isn't really necessary but what
+static does is it actually enables us to
+static does is it actually enables us to
+static does is it actually enables us to
+use width in another class without
+use width in another class without
+use width in another class without
+actually you know creating an instance
+actually you know creating an instance
+actually you know creating an instance
+of the game object so yeah integer int
+of the game object so yeah integer int
+of the game object so yeah integer int
+means that it's an integer so it's not
+means that it's an integer so it's not
+means that it's an integer so it's not
+it doesn't have decimal it's not like
+it doesn't have decimal it's not like
+it doesn't have decimal it's not like
+3.2 it's just 300 it's an integer and
+3.2 it's just 300 it's an integer and
+3.2 it's just 300 it's an integer and
+width is the name of our
+width is the name of our
+width is the name of our
+variable all right and we've set that
+variable all right and we've set that
+variable all right and we've set that
+equal to 300 so in other in other words
+equal to 300 so in other in other words
+equal to 300 so in other in other words
+we've created a variable called width
+we've created a variable called width
+we've created a variable called width
+with the value of 300 next thing we'll
+with the value of 300 next thing we'll
+with the value of 300 next thing we'll
+do is do the same do the same thing for
+do is do the same do the same thing for
+do is do the same do the same thing for
+height now I don't actually know what
+height now I don't actually know what
+height now I don't actually know what
+height I want it to be right but what I
+height I want it to be right but what I
+height I want it to be right but what I
+do know is that I want it to be in a 169
+do know is that I want it to be in a 169
+do know is that I want it to be in a 169
+and aspect ratio so what I can do is
+and aspect ratio so what I can do is
+and aspect ratio so what I can do is
+simply say that the height is equal to
+simply say that the height is equal to
+simply say that the height is equal to
+width / 16 * 9 so essentially I'm
+width / 16 * 9 so essentially I'm
+width / 16 * 9 so essentially I'm
+working out the height to be you know
+working out the height to be you know
+working out the height to be you know
+whatever whatever is 169 based on the
+whatever whatever is 169 based on the
+whatever whatever is 169 based on the
+width of 300 um and that's actually
+width of 300 um and that's actually
+width of 300 um and that's actually
+really important in Java in any
+really important in Java in any
+really important in Java in any
+programming language you don't actually
+programming language you don't actually
+programming language you don't actually
+have to work everything out by yourself
+have to work everything out by yourself
+have to work everything out by yourself
+you can let the computer um actually
+you can let the computer um actually
+you can let the computer um actually
+solve stuff like this for you and that's
+solve stuff like this for you and that's
+solve stuff like this for you and that's
+a great it's a great tip for programming
+a great it's a great tip for programming
+a great it's a great tip for programming
+cuz a lot of people will go ahead and
+cuz a lot of people will go ahead and
+cuz a lot of people will go ahead and
+open up um and open up a
+open up um and open up a
+open up um and open up a
+calculator and type in 300 you know
+calculator and type in 300 you know
+calculator and type in 300 you know
+divid by 16 * 9 and be like okay it's
+divid by 16 * 9 and be like okay it's
+divid by 16 * 9 and be like okay it's
+168.75 I'm going to pop that in here now
+168.75 I'm going to pop that in here now
+168.75 I'm going to pop that in here now
+you could it would give you the same
+you could it would give you the same
+you could it would give you the same
+result but it's much faster and it's
+result but it's much faster and it's
+result but it's much faster and it's
+much more
+much more
+much more
+readable um to leave it like that
+readable um to leave it like that
+readable um to leave it like that
+because for example in the future if you
+because for example in the future if you
+because for example in the future if you
+wanted to change the aspect ratio to
+wanted to change the aspect ratio to
+wanted to change the aspect ratio to
+1610 you could simply just do this and
+1610 you could simply just do this and
+1610 you could simply just do this and
+that's it you're done so yeah now we've
+that's it you're done so yeah now we've
+that's it you're done so yeah now we've
+got a withd and height variable I want
+got a withd and height variable I want
+got a withd and height variable I want
+to create a scale variable so public
+to create a scale variable so public
+to create a scale variable so public
+static int scale equals 3 now what I've
+static int scale equals 3 now what I've
+static int scale equals 3 now what I've
+done here is I've I've essentially just
+done here is I've I've essentially just
+done here is I've I've essentially just
+created a variable that will contain how
+created a variable that will contain how
+created a variable that will contain how
+how much our actual game will get Scaled
+how much our actual game will get Scaled
+how much our actual game will get Scaled
+up to now because we're using pure Java
+up to now because we're using pure Java
+up to now because we're using pure Java
+and we're not actually going to involve
+and we're not actually going to involve
+and we're not actually going to involve
+the graphics card at all here we we
+the graphics card at all here we we
+the graphics card at all here we we
+don't we don't really have room to you
+don't we don't really have room to you
+don't we don't really have room to you
+know create high a high resolution game
+know create high a high resolution game
+know create high a high resolution game
+here we're sort of going to do like a
+here we're sort of going to do like a
+here we're sort of going to do like a
+retro Style game you know you could say
+retro Style game you know you could say
+retro Style game you know you could say
+like r with the m God because that looks
+like r with the m God because that looks
+like r with the m God because that looks
+fairly fairly retro so essentially what
+fairly fairly retro so essentially what
+fairly fairly retro so essentially what
+I've done here is I'm going to what I'm
+I've done here is I'm going to what I'm
+I've done here is I'm going to what I'm
+what I'm going to do in the future is
+what I'm going to do in the future is
+what I'm going to do in the future is
+scale up this width and height by three
+scale up this width and height by three
+scale up this width and height by three
+so I'm going to multiply the width and
+so I'm going to multiply the width and
+so I'm going to multiply the width and
+height variables by three in certain
+height variables by three in certain
+height variables by three in certain
+areas in areas to make the window so
+areas in areas to make the window so
+areas in areas to make the window so
+essentially our window will be 900
+essentially our window will be 900
+essentially our window will be 900
+pixels wide and then the equivalent in
+pixels wide and then the equivalent in
+pixels wide and then the equivalent in
+height based on 169 aspect
+height based on 169 aspect
+height based on 169 aspect
+ratio um but we're only going to to
+ratio um but we're only going to to
+ratio um but we're only going to to
+actually render for 300 pixels so what
+actually render for 300 pixels so what
+actually render for 300 pixels so what
+we'll get is something that's actually
+we'll get is something that's actually
+we'll get is something that's actually
+three times larger than our current
+three times larger than our current
+three times larger than our current
+window but um the performance will be as
+window but um the performance will be as
+window but um the performance will be as
+if it was 300 pixels wide so yeah um
+if it was 300 pixels wide so yeah um
+if it was 300 pixels wide so yeah um
+again what what def finding all of this
+again what what def finding all of this
+again what what def finding all of this
+as public static and they're all
+as public static and they're all
+as public static and they're all
+integers and we've created three
+integers and we've created three
+integers and we've created three
+variables in this video in this episode
+variables in this video in this episode
+variables in this video in this episode
+one um and we've set values to them so
+one um and we've set values to them so
+one um and we've set values to them so
+next episode we'll uh we'll take a look
+next episode we'll uh we'll take a look
+next episode we'll uh we'll take a look
+at continuing with our game so hope you
+at continuing with our game so hope you
+at continuing with our game so hope you
+enjoyed the video hit the like button if
+enjoyed the video hit the like button if
+enjoyed the video hit the like button if
+you did did and uh yeah I'll see you
+you did did and uh yeah I'll see you
+you did did and uh yeah I'll see you
+guys later bye
+guys later bye
+guys later bye
+[Music]
